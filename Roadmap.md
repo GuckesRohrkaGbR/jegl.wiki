@@ -53,12 +53,76 @@
 |WhirlAndPinchFilter        |      |          |
 |WindFilter                 |      |          |
 
+### Light and Shadow
+|Filter              |Status|Dibs|
+|--------------------|------|----|
+|DropShadowFilter    |      |    |
+|GlassTileFilter     |      |    |
+|GradientFlareFilter |      |    |
+|LensFlareFilter     |      |    |
+|PerspectiveFilter   |      |    |
+|SparkleFilter       |      |    |
+|SupernovaFilter     |      |    |
+|XachEffectFilter    |      |    |
+
+### Noise
+|Filter              |Status|Dibs|
+|--------------------|------|----|
+|DropShadowFilter    |      |    |
+|GlassTileFilter     |      |    |
+|GradientFlareFilter |      |    |
+|LensFlareFilter     |      |    |
+|PerspectiveFilter   |      |    |
+|SparkleFilter       |      |    |
+|SupernovaFilter     |      |    |
+|XachEffectFilter    |      |    |
+
+### Generic
+|Filter           |Status|Dibs|
+|-----------------|------|----|
+|DilateFilter     |      |    |
+|ErodeNoiseFilter |      |    |
+
+### Artistic
+|Filter           |Status|Dibs|
+|-----------------|------|----|
+|ApplyCanvasFilter|      |    |
+|CartoonFilter    |      |    |
+|ClothifyFilter   |      |    |
+|CubismFilter     |      |    |
+|OilifyFilter     |      |    |
+|PhotocopyFilter  |      |    |
+|PredatorFilter   |      |    |
+|SoftglowFilter   |      |    |
+|WeaveFilter      |      |    |
+
+### Combine
+|Filter           |Status|Dibs|
+|-----------------|------|----|
+|DepthMergeFilter |      |    |
+|FilmstripFilter  |      |    |
+
+
 ### Crop
 |Filter           |Status|Dibs|
 |-----------------|------|----|
-|CropToSizeFilter |      |    |
-|AutocropFilter   |      |    |
-|ZealousCropFilter|      |    |
+|HsvNoiseFilter   |      |    |
+|HurlNoiseFilter  |      |    |
+|PickNoiseFilter  |      |    |
+|RgbNoiseFilter   |      |    |
+|SlurNoiseFilter  |      |    |
+|SpreadNoiseFilter|      |    |
+
+### Edge Detection
+|Filter                     |Status|Dibs|
+|---------------------------|------|----|
+|SobelFilter                |      |    |
+|LaplaceFilter              |      |    |
+|NeonFilter                 |      |    |
+|DifferenceOfGaussiansFilter|      |    |
+|PrewittFilter              |      |    |
+|RobertsFilter              |      |    |
+
 
 ### Trivial
 |Filter                   |Status|Dibs      |
