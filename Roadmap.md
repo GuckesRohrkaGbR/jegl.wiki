@@ -1,9 +1,11 @@
 ## Filter
 
-### Grayscale
+### Color
 |Filter                   |Status|Dibs      |
 |-------------------------|------|----------|
 |AverageGrayscaleFilter   |done  |          |
+|BlackAndWhiteFilter      |done  |          |
+|TransmuteColorFilter     |      |          |
 |LightingGrayscaleFilter  |done  |          |
 |LuminosityGrayscaleFilter|wip   |Hinkelfuss|
 
@@ -11,6 +13,14 @@
 |Filter                   |Status|Dibs      |
 |-------------------------|------|----------|
 |BoxBlurFilter            |done  |          |
+|GaussianBlurFilter       |      |          |
+
+### Crop
+|Filter           |Status|Dibs|
+|-----------------|------|----|
+|CropToSizeFilter |      |    |
+|AutocropFilter   |      |    |
+|ZealousCrop      |      |    |
 
 ### Trivial
 |Filter                   |Status|Dibs      |
