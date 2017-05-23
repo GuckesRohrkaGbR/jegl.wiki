@@ -66,16 +66,15 @@
 |XachEffectFilter    |      |    |
 
 ### Noise
-|Filter              |Status|Dibs|
-|--------------------|------|----|
-|DropShadowFilter    |      |    |
-|GlassTileFilter     |      |    |
-|GradientFlareFilter |      |    |
-|LensFlareFilter     |      |    |
-|PerspectiveFilter   |      |    |
-|SparkleFilter       |      |    |
-|SupernovaFilter     |      |    |
-|XachEffectFilter    |      |    |
+|Filter           |Status|Dibs|
+|-----------------|------|----|
+|HsvNoiseFilter   |      |    |
+|HurlNoiseFilter  |      |    |
+|PickNoiseFilter  |      |    |
+|RgbNoiseFilter   |      |    |
+|SlurNoiseFilter  |      |    |
+|SpreadNoiseFilter|      |    |
+
 
 ### Generic
 |Filter           |Status|Dibs|
@@ -102,16 +101,103 @@
 |DepthMergeFilter |      |    |
 |FilmstripFilter  |      |    |
 
-
 ### Crop
 |Filter           |Status|Dibs|
 |-----------------|------|----|
-|HsvNoiseFilter   |      |    |
-|HurlNoiseFilter  |      |    |
-|PickNoiseFilter  |      |    |
-|RgbNoiseFilter   |      |    |
-|SlurNoiseFilter  |      |    |
-|SpreadNoiseFilter|      |    |
+|AutocropFilter   |      |    |
+|ZealousCropFilter|      |    |
+
+### Decor
+|Filter                     |Status|Dibs|
+|---------------------------|------|----|
+|AddBevelFilter             |      |    |
+|AddBorderFilter            |      |    |
+|CoffeeStainFilter          |      |    |
+|FuzzyBorderFilter          |      |    |
+|OldPhotoFilter             |      |    |
+|RoundCornersFilter         |      |    |
+|SlideFilter                |      |    |
+|StencilCarveFilter         |      |    |
+|StencilChromeFilter        |      |    |
+
+### Map
+|Filter                     |Status|Dibs|
+|---------------------------|------|----|
+|BumpMapFilter              |      |    |
+|DisplaceFilter             |      |    |
+|FractalTraceFilter         |      |    |
+|IllusionFilter             |      |    |
+|MakeSeamlessFilter         |      |    |
+|MapObjectFilter            |      |    |
+|PaperTileFilter            |      |    |
+|SmallTilesFilter           |      |    |
+|TileFilter                 |      |    |
+|WarpFilter                 |      |    |
+
+### Rendering
+|Filter                     |Status|Dibs|
+|---------------------------|------|----|
+|DifferenceCloudsFilter     |      |    |
+|FogFilter                  |      |    |
+|PlasmaFilter               |      |    |
+|SolidNoiseFilter           |      |    |
+|FlameFilter                |      |    |
+|IFSFractalFilter           |      |    |
+|CheckerboardFilter         |      |    |
+|CMLExplorerFilter          |      |    |
+|DiffractionPatternsFilter  |      |    |
+|GridFilter                 |      |    |
+|JigsawFilter               |      |    |
+|MazeFilter                 |      |    |
+|QbistFilter                |      |    |
+|SinusFilter                |      |    |
+|CircuitFilter              |      |    |
+|FractalExplorerFilter      |      |    |
+|GfigFilter                 |      |    |
+|LavaFilter                 |      |    |
+|LineNovaFilter             |      |    |
+|SphereDesignerFilter       |      |    |
+|SpyrogimpFilter            |      |    |
+
+### Web
+|Filter                     |Status|Dibs|
+|---------------------------|------|----|
+|ImageMapFilter             |      |    |
+|SemiFlattenFilter          |      |    |
+|SliceFilter                |      |    |
+
+### Animation
+|Filter                     |Status|Dibs|
+|---------------------------|------|----|
+|BlendFilter                |      |    |
+|BurnInFilter               |      |    |
+|RipplingFilter             |      |    |
+|SpinningGlobeFilter        |      |    |
+|WavesFilter                |      |    |
+|OptimizeFilter             |      |    |
+
+### Logo
+|Filter                     |Status|Dibs|
+|---------------------------|------|----|
+|BlendFilter                |      |    |
+|3DOutlineFilter            |      |    |
+|AlienGlowFilter            |      |    |
+|AlienNeonFilter            |      |    |
+|BasicGradientFilter        |      |    |
+|BlendedFilter              |      |    |
+|BovinationFilter           |      |    |
+|ChalkFilter                |      |    |
+|ChipAwayFilter             |      |    |
+|ChromeFilter               |      |    |
+|ComicBookFilter            |      |    |
+|CoolMetalFilter            |      |    |
+|FrostyFilter               |      |    |
+|GlossyFilter               |      |    |
+|GlowingHotFilter           |      |    |
+|GradientBevelFilter        |      |    |
+|NeonFilter                 |      |    |
+|ParticleTraceFilter        |      |    |
+|TexturedFilter             |      |    |
 
 ### Edge Detection
 |Filter                     |Status|Dibs|
