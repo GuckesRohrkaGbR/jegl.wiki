@@ -8,6 +8,7 @@
 |TransmuteColorFilter     |      |          |
 |LightingGrayscaleFilter  |done  |          |
 |LuminosityGrayscaleFilter|wip   |Hinkelfuss|
+|SepiaFilter              |      |ET        |
 
 ### Blur
 |Filter                     |Status|Dibs      |
@@ -102,10 +103,10 @@
 |FilmstripFilter  |      |    |
 
 ### Crop
-|Filter           |Status|Dibs|
-|-----------------|------|----|
-|AutocropFilter   |      |    |
-|ZealousCropFilter|      |    |
+|Filter           |Status|Dibs   |
+|-----------------|------|-------|
+|AutocropFilter   |      |       |
+|ZealousCropFilter|wip   |cguckes|
 
 ### Decor
 |Filter                     |Status|Dibs|
@@ -202,7 +203,7 @@
 ### Edge Detection
 |Filter                     |Status|Dibs|
 |---------------------------|------|----|
-|SobelFilter                |      |    |
+|SobelFilter                |done  |    |
 |ScharrFilter               |      |    |
 |LaplaceFilter              |      |    |
 |NeonFilter                 |      |    |
