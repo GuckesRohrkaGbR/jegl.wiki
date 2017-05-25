@@ -203,6 +203,7 @@
 |Filter                     |Status|Dibs|
 |---------------------------|------|----|
 |SobelFilter                |      |    |
+|ScharrFilter               |      |    |
 |LaplaceFilter              |      |    |
 |NeonFilter                 |      |    |
 |DifferenceOfGaussiansFilter|      |    |
