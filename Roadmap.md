@@ -8,7 +8,7 @@
 |TransmuteColorFilter     |      |          |
 |LightingGrayscaleFilter  |done  |          |
 |LuminosityGrayscaleFilter|wip   |Hinkelfuss|
-|SepiaFilter              |      |ET        |
+|SepiaFilter              |done  |ET        |
 
 ### Blur
 |Filter                     |Status|Dibs      |
