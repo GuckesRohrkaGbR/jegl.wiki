@@ -5,7 +5,7 @@
 |-------------------------|------|----------|
 |AverageGrayscaleFilter   |done  |          |
 |BlackAndWhiteFilter      |done  |          |
-|TransmuteColorFilter     |      |          |
+|TransmuteColorFilter     |done  |          |
 |LightingGrayscaleFilter  |done  |          |
 |LuminosityGrayscaleFilter|done  |Hinkelfuss|
 |SepiaFilter              |done  |ET        |
