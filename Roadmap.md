@@ -7,7 +7,7 @@
 |BlackAndWhiteFilter      |done  |          |
 |TransmuteColorFilter     |      |          |
 |LightingGrayscaleFilter  |done  |          |
-|LuminosityGrayscaleFilter|wip   |Hinkelfuss|
+|LuminosityGrayscaleFilter|done  |Hinkelfuss|
 |SepiaFilter              |done  |ET        |
 
 ### Blur
