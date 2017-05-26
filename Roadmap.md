@@ -28,7 +28,7 @@
 |DestripeFilter             |      |          |
 |NonLinearFilter            |      |          |
 |RedEyeRemovalFilter        |      |          |
-|SharpenFilter              |      |          |
+|SharpenFilter              |wip   |cguckes   |
 |UnsharpMaskFilter          |      |          |
 
 ### Distortion
