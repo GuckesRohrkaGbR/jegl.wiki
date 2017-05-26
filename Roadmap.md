@@ -208,7 +208,7 @@
 |LaplaceFilter              |      |    |
 |NeonFilter                 |      |    |
 |DifferenceOfGaussiansFilter|      |    |
-|PrewittFilter              |      |    |
+|PrewittFilter              |      |MJ  |
 |RobertsFilter              |      |    |
 
 
