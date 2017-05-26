@@ -14,7 +14,7 @@
 |Filter                     |Status|Dibs      |
 |---------------------------|------|----------|
 |BoxBlurFilter              |done  |          |
-|GaussianBlurFilter         |      |          |
+|GaussianBlurFilter         |done  |          |
 |SelectiveGaussianBlurFilter|      |          |
 |MotionBlurFilter           |      |          |
 |PixelizeFilter             |      |          |
