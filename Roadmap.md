@@ -204,11 +204,11 @@
 |Filter                     |Status|Dibs|
 |---------------------------|------|----|
 |SobelFilter                |done  |    |
-|ScharrFilter               |      |    |
+|ScharrFilter               |done  |    |
 |LaplaceFilter              |      |    |
 |NeonFilter                 |      |    |
 |DifferenceOfGaussiansFilter|      |    |
-|PrewittFilter              |      |MJ  |
+|PrewittFilter              |done  |MJ  |
 |RobertsFilter              |      |    |
 
 
