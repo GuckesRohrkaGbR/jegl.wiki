@@ -28,7 +28,7 @@
 |DestripeFilter             |      |          |
 |NonLinearFilter            |      |          |
 |RedEyeRemovalFilter        |      |          |
-|SharpenFilter              |wip   |cguckes   |
+|SharpenFilter              |done  |cguckes   |
 |UnsharpMaskFilter          |      |          |
 
 ### Distortion
@@ -89,6 +89,7 @@
 |ApplyCanvasFilter|      |    |
 |CartoonFilter    |      |    |
 |ClothifyFilter   |      |    |
+|ReliefFilter     |done  |    |
 |CubismFilter     |      |    |
 |OilifyFilter     |      |    |
 |PhotocopyFilter  |      |    |
